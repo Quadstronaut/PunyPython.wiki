@@ -74,7 +74,7 @@ PunyPython/
 │   ├── Armstrong_number_check.py      — check if a number equals the sum of its digits each raised to the power of the number of digits
 │   ├── add_2_numbers/                 — 6 approaches (inline, function, lambda, recursive, input(), operator module)
 │   ├── factorial/                     — 4 approaches (math module, numpy*, recursive, prime-factorization path)
-│   └── maximum_of_2_numbers/          — 6 approaches (if/else, function, ternary, lambda, max(), sort)
+│   └── maximum_of_2_numbers/          — 6 approaches (if/else-in-function, max() builtin, ternary, lambda, sort, list_comprehension)
 │
 ├── Textual/
 │   ├── hello_world.py                 — print("Hello World")

@@ -38,10 +38,10 @@ A directory is considered a virtual environment if it contains `bin/activate`. S
 
 ```
 Listing virtual environments in the current directory:
-  myenv
-  testenv
+✅ myenv
+✅ testenv
 
-To activate an environment (Unix), use: source <env_name>/bin/activate
+To activate an environment, use: 'source <env_name>/bin/activate'
 ```
 
 If no environments are found, prints: `No virtual environments found.`

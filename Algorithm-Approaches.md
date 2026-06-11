@@ -63,7 +63,7 @@ Six approaches from inline expression to recursive addition — primarily useful
 
 ### Maximum of two numbers (`Mathmatical/maximum_of_2_numbers/`)
 
-Six approaches covering: `if/else`, a plain function, ternary, lambda, `max()`, and sort-then-index — useful for comparing code golf against clarity.
+Six approaches covering: `if/else` inside a named function, `max()` builtin, ternary, lambda, sort-then-index, and list comprehension — useful for comparing code golf against clarity.
 
 ### Factorial (`Mathmatical/factorial/`)
 
